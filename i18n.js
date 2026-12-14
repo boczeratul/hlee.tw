@@ -124,7 +124,7 @@
       "w9.c": "國立台灣大學",
       "w9.d": "台灣演化智慧實驗室：研究基因演算法與其他 AI、機器學習領域。",
       "work.school": "國立台灣大學",
-      "work.degrees": "電機工程碩士，資訊組（2012）· 電機工程學士（2010）",
+      "work.degrees": "電機工程碩士，計算機組（2012）· 電機工程學士（2010）",
       "about.founder": "共同創辦 Blocto（portto），AppWorks 加速器第 19 屆。",
       "about.eng": "2014 年起的全端工程師：React、Node.js、行動 App 與區塊鏈基礎建設。",
       "work.present": "至今",
