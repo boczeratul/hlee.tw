@@ -62,7 +62,3 @@ strip.addEventListener("click", (e) => {
   if (f && !moved) f.classList.toggle("dev");
 });
 
-// Talk cards: tap develops the frame on touch screens
-document.querySelectorAll(".talk").forEach((t) =>
-  t.addEventListener("click", (e) => { if (!e.target.closest("a")) t.classList.toggle("dev"); })
-);

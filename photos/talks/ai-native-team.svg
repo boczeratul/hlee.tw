@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <!-- The AI-Native Engineering Team: a git graph where human (circle) and agent (diamond) commits branch, get reviewed, and merge into main -->
+  <defs>
+    <radialGradient id="glow" cx="30%" cy="40%" r="50%">
+      <stop offset="0" stop-color="#e2402f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e2402f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="#161412"/>
+  <rect width="800" height="320" fill="url(#glow)"/>
+  <!-- main line -->
+  <path d="M40 200H760" stroke="#ede6da" stroke-opacity="0.55" stroke-width="3"/>
+  <!-- branches -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M150 200C190 200 190 120 230 120H370C410 120 410 200 450 200" stroke="#ff9f43"/>
+    <path d="M300 200C340 200 340 270 380 270H520C560 270 560 200 600 200" stroke="#7ee787" stroke-opacity="0.85"/>
+    <path d="M470 200C510 200 510 70 550 70H640C680 70 680 200 710 200" stroke="#ff9f43" stroke-opacity="0.7"/>
+  </g>
+  <!-- human commits: circles -->
+  <g fill="#0d0c0b" stroke="#ede6da" stroke-width="2.5">
+    <circle cx="95" cy="200" r="9"/><circle cx="150" cy="200" r="9"/><circle cx="300" cy="200" r="9"/>
+    <circle cx="450" cy="200" r="11" stroke="#ff9f43"/><circle cx="600" cy="200" r="11" stroke="#7ee787"/>
+    <circle cx="710" cy="200" r="11" stroke="#ff9f43"/>
+    <circle cx="300" cy="120" r="8" stroke="#ff9f43"/><circle cx="450" cy="270" r="8" stroke="#7ee787"/>
+  </g>
+  <!-- agent commits: diamonds -->
+  <g fill="#ff9f43">
+    <path d="M250 110l10 10-10 10-10-10z"/><path d="M350 110l10 10-10 10-10-10z"/>
+    <path d="M570 60l10 10-10 10-10-10z"/><path d="M620 60l10 10-10 10-10-10z"/>
+  </g>
+  <g fill="#7ee787"><path d="M400 260l10 10-10 10-10-10z"/><path d="M500 260l10 10-10 10-10-10z"/></g>
+  <!-- review marks -->
+  <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">
+    <text x="438" y="232" fill="#ff9f43">✓ review</text>
+    <text x="588" y="232" fill="#7ee787">✓ review</text>
+    <text x="704" y="232" fill="#ff9f43">✓</text>
+  </g>
+  <!-- legend -->
+  <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" fill="#8f877b">
+    <circle cx="568" cy="296" r="6" fill="none" stroke="#ede6da" stroke-width="2"/><text x="582" y="300">human</text>
+    <path d="M648 288l8 8-8 8-8-8z" fill="#ff9f43"/><text x="664" y="300">agent</text>
+    <text x="90" y="300">$ git log --graph main</text>
+  </g>
+</svg>
