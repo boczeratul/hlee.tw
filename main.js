@@ -10,7 +10,7 @@ if (vf && window.matchMedia("(hover: hover)").matches) {
     vf.classList.add("on");
     vf.style.setProperty("--x", e.clientX + "px");
     vf.style.setProperty("--y", e.clientY + "px");
-    vf.classList.toggle("lock", !!e.target.closest("a, .frame, .facet, .btn"));
+    vf.classList.toggle("lock", !!e.target.closest("a, .frame, .facet, .talk, .btn"));
   });
   document.addEventListener("pointerleave", () => vf.classList.remove("on"));
 }
@@ -22,7 +22,7 @@ const io = new IntersectionObserver(
   }),
   { threshold: 0.2 }
 );
-document.querySelectorAll(".lede, .facet, .big, .links").forEach((el) => {
+document.querySelectorAll(".lede, .facet, .talk, .press, .big, .links").forEach((el) => {
   el.classList.add("reveal");
   io.observe(el);
 });
@@ -61,3 +61,8 @@ strip.addEventListener("click", (e) => {
   const f = e.target.closest(".frame");
   if (f && !moved) f.classList.toggle("dev");
 });
+
+// Talk cards: tap develops the frame on touch screens
+document.querySelectorAll(".talk").forEach((t) =>
+  t.addEventListener("click", (e) => { if (!e.target.closest("a")) t.classList.toggle("dev"); })
+);

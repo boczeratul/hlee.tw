@@ -40,6 +40,7 @@
     <nav>
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#speaking" data-i18n="nav.speaking">Speaking</a>
       <a href="#photos" data-i18n="nav.photos">Photos</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
       <div class="lang" role="group" aria-label="Language">
@@ -174,9 +175,78 @@
       <a class="btn" href="https://www.linkedin.com/in/hleetw" target="_blank" rel="noopener" data-i18n="work.more">Full history on LinkedIn →</a>
     </section>
 
+    <!-- SPEAKING: talk topics, bios, past talks. -->
+    <section id="speaking" class="speaking">
+      <h2 class="section-title"><span>03</span> <b data-i18n="nav.speaking">Speaking</b></h2>
+      <p class="lede" data-i18n="sp.lede">Talks on wallet UX, moving from crypto to AI, and building AI-native engineering teams. For conferences, meetups, podcasts and company sessions.</p>
+
+      <p class="term-head"><code>$ ls talks/</code></p>
+      <div class="talks">
+        <article class="talk">
+          <figure class="talk-frame" data-n="1"><img src="/photos/04.jpg" alt="" loading="lazy" decoding="async" /></figure>
+          <h3 data-i18n="t1.t">Wallets Anyone Can Use: Six and a Half Years of Blocto</h3>
+          <p data-i18n="t1.d">What it takes to make a blockchain wallet simple enough for people who don't care about blockchains. Product and UX lessons from co-founding Blocto (portto) and leading it as CEO from 2019 to 2025.</p>
+        </article>
+        <article class="talk">
+          <figure class="talk-frame" data-n="2"><img src="/photos/10.jpg" alt="" loading="lazy" decoding="async" /></figure>
+          <h3 data-i18n="t2.t">From Chains to Agents: What Crypto Engineering Teaches AI Builders</h3>
+          <p data-i18n="t2.d">From a zero-fee exchange, to blocklattice consensus, to a consumer wallet, and now an AI-native trading ecosystem at MetisAI. What carries over between the two waves, and what has to be unlearned.</p>
+        </article>
+        <article class="talk">
+          <figure class="talk-frame" data-n="3"><img src="/photos/09.jpg" alt="" loading="lazy" decoding="async" /></figure>
+          <h3 data-i18n="t3.t">The AI-Native Engineering Team</h3>
+          <p data-i18n="t3.d">How should an engineering org change when AI agents join the team? Hiring, code review, planning and ownership, from leading the MetisAI engineering teams at QSG.</p>
+        </article>
+      </div>
+
+      <div class="press">
+        <figure class="headshot">
+          <a href="/photos/headshot.jpg" download="hsuan-lee-headshot.jpg"><img src="/photos/headshot.jpg" alt="Hsuan Lee" width="1280" height="1280" loading="lazy"></a>
+          <figcaption data-i18n="sp.headshot">Headshot · click to download, free to use for event promotion</figcaption>
+        </figure>
+        <div class="bios">
+          <h3 class="bio-label" data-i18n="sp.bioShort">Short bio · 50 words</h3>
+          <p class="bio" data-i18n="sp.bio50">Hsuan Lee is MetisAI BU Head and VP of Engineering at QSG, building an AI-native trading ecosystem. Previously, Hsuan co-founded the blockchain wallet Blocto (portto), led it as CEO from 2019 to 2025, and led engineering at COBINHOOD and DEXON. Based in Taipei, Hsuan also shoots film photography.</p>
+          <h3 class="bio-label" data-i18n="sp.bioLong">Long bio · 120 words</h3>
+          <p class="bio" data-i18n="sp.bio120">Hsuan Lee is a founder and software engineer based in Taipei. Hsuan is MetisAI BU Head and VP of Engineering at QSG, leading the business and engineering teams behind an AI-native trading ecosystem. From 2019 to 2025, Hsuan co-founded Blocto (portto) and led it as CEO for six and a half years, building a blockchain wallet simple enough for anyone to use, and is an AppWorks Accelerator #19 alum. Before that, Hsuan was VP of Engineering at DEXON Foundation and at COBINHOOD, the world's first zero-fee crypto exchange, and taught the technical blockchain curriculum at College of Blockchain Asia. Hsuan started as a web engineer at Yahoo, Agoda and 17 Media, and holds B.S. and M.S. degrees from National Taiwan University.</p>
+        </div>
+      </div>
+
+      <p class="term-head"><code>$ git log --talks</code></p>
+      <ul class="past">
+        <li>
+          <span class="when">2023 · Paris</span>
+          <span><b>AAvolution: Account Abstraction Village</b> <span data-i18n="sp.aaEthcc">(EthCC week)</span> · <span data-i18n="sp.aaRole">Panelist, “The future of AA Wallets”; moderator, “A Multi-Chain Future: Key Catalysts to Mass Adoption”</span> · <a href="https://luma.com/AAvolution" target="_blank" rel="noopener" data-i18n="sp.agenda">agenda</a></span>
+        </li>
+        <li>
+          <span class="when">2022</span>
+          <span><b>COSCUP 2022</b> · <span data-i18n="sp.mainTrack">Main track</span>: Web3 產業的技術現況 · <a href="https://www.youtube.com/watch?v=Cinl-FOD2MA" target="_blank" rel="noopener" data-i18n="sp.video">video</a></span>
+        </li>
+        <li>
+          <span class="when">2022</span>
+          <span><b>COSCUP 2022</b> · Aptos 區塊鏈：Facebook Diem 浴火重生 · <a href="https://www.youtube.com/watch?v=9oNH1_7GBDg" target="_blank" rel="noopener" data-i18n="sp.video">video</a></span>
+        </li>
+        <li>
+          <span class="when">2021</span>
+          <span><b>COSCUP 2021</b> · Build a dApp on Flow in 30 minutes · <a href="https://www.youtube.com/watch?v=7KjyCHw9RIE" target="_blank" rel="noopener" data-i18n="sp.video">video</a></span>
+        </li>
+        <li>
+          <span class="when">2020</span>
+          <span><b>COSCUP 2020</b> · Resource-Oriented Programming in Libra Move and Flow Cadence · <a href="https://www.youtube.com/watch?v=M9c35fs2Ha8" target="_blank" rel="noopener" data-i18n="sp.video">video</a></span>
+        </li>
+        <li>
+          <span class="when">2019 — 2020</span>
+          <span><b data-i18n="w2.c">College of Blockchain Asia</b> · <span data-i18n="sp.past1">Technical Course Director &amp; Lecturer: technical blockchain curriculum</span></span>
+        </li>
+      </ul>
+
+      <p class="cta-copy" data-i18n="sp.cta">Organizing a conference, meetup or podcast? Send the date, audience and format.</p>
+      <a class="btn" href="mailto:h@carpediem.tw?subject=Speaking%20invitation" data-i18n="sp.ctaBtn">Invite Hsuan to speak →</a>
+    </section>
+
     <!-- PHOTOS: film strip, frames develop on hover -->
     <section id="photos" class="photos">
-      <h2 class="section-title"><span>03</span> <b data-i18n="photos.title">Photographs</b></h2>
+      <h2 class="section-title"><span>04</span> <b data-i18n="photos.title">Photographs</b></h2>
       <p class="hint" data-i18n="photos.hint">Hover or tap a frame to develop it.</p>
       <!-- Photos from @analog_nomad_; files live in /photos -->
       <div class="strip" tabindex="0" aria-label="Film strip">
@@ -200,7 +270,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="contact">
-      <h2 class="section-title"><span>04</span> <b data-i18n="nav.contact">Contact</b></h2>
+      <h2 class="section-title"><span>05</span> <b data-i18n="nav.contact">Contact</b></h2>
       <p class="big" data-i18n-html="contact.big">Let's build something<br /><em>or go shoot a roll.</em></p>
       <ul class="links">
         <li><a href="https://www.linkedin.com/in/hleetw" target="_blank" rel="noopener">LinkedIn</a></li>

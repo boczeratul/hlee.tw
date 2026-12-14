@@ -14,6 +14,11 @@
       ],
       "destination": "https://hlee.tw/:path*",
       "permanent": true
+    },
+    {
+      "source": "/speaking",
+      "destination": "/#speaking",
+      "permanent": false
     }
   ],
   "headers": [
