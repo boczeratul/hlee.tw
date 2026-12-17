@@ -9,7 +9,7 @@
   --line: rgba(237, 230, 218, 0.12);
   --serif: "Fraunces", Georgia, serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
-  --sans: "Inter", system-ui, sans-serif;
+  --sans: "Inter", "Noto Sans TC", "PingFang TC", system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -301,11 +301,12 @@ section {
 .frame:hover figcaption, .frame.dev figcaption { opacity: 1; pointer-events: auto; }
 
 /* ---------- Speaking ---------- */
+.speaking .lede { font: 400 clamp(21px, 2.4vw, 30px)/1.5 var(--sans); max-width: 26em; text-wrap: balance; }
 .talks { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 0 0 72px; }
 .talk { border: 1px solid var(--line); background: var(--bg-2); padding: 0 0 24px; transition: border-color 0.3s; }
 .talk:hover, .talk:focus-within { border-color: var(--amber); }
-.talk h3 { font: 600 21px/1.3 var(--serif); margin: 20px 24px 8px; }
-.talk p { margin: 0 24px; color: var(--muted); font-size: 15px; }
+.talk h3 { font: 600 20px/1.45 var(--sans); text-wrap: balance; margin: 20px 24px 8px; }
+.talk p { margin: 0 24px; color: var(--muted); font-size: 16px; text-wrap: pretty; }
 /* Each talk has a topic image: the official logo, or an illustration in the site palette */
 .talk-frame { position: relative; margin: 0; height: 150px; overflow: hidden; background: #161412; border-bottom: 1px solid var(--line); }
 .talk-frame::before {
@@ -333,7 +334,7 @@ section {
 .past li.placeholder { outline-offset: -2px; color: var(--muted); }
 .past li.placeholder::after { top: 4px; }
 @media (max-width: 560px) { .past li { grid-template-columns: 1fr; gap: 2px; } }
-.cta-copy { font: 300 clamp(20px, 2.4vw, 26px)/1.4 var(--serif); margin: 0 0 20px; max-width: 26em; }
+.cta-copy { font: 400 clamp(19px, 2vw, 24px)/1.5 var(--sans); margin: 0 0 20px; max-width: 26em; text-wrap: balance; }
 
 /* ---------- Contact ---------- */
 .big { font: 700 clamp(40px, 7vw, 92px)/1 var(--serif); letter-spacing: -0.03em; margin: 0 0 48px; }
@@ -365,16 +366,18 @@ span.placeholder::after { top: auto; bottom: -16px; white-space: nowrap; }
 .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- Traditional Chinese typography ---------- */
-:lang(zh-TW) body { font-family: "Inter", "Noto Sans TC", system-ui, sans-serif; }
-:lang(zh-TW) .lede, :lang(zh-TW) .big, :lang(zh-TW) .role-founder, :lang(zh-TW) .role-photo,
-:lang(zh-TW) .facet-founder h3, :lang(zh-TW) .facet-photo h3, :lang(zh-TW) .entry h3,
-:lang(zh-TW) .talk h3, :lang(zh-TW) .cta-copy {
+:lang(zh-TW) .about .lede, :lang(zh-TW) .big, :lang(zh-TW) .role-founder, :lang(zh-TW) .role-photo,
+:lang(zh-TW) .facet-founder h3, :lang(zh-TW) .facet-photo h3, :lang(zh-TW) .entry h3 {
   font-family: "Fraunces", "Noto Serif TC", serif;
   letter-spacing: 0.02em;
 }
 :lang(zh-TW) .role-photo, :lang(zh-TW) .facet-photo h3, :lang(zh-TW) .entry h3 .co, :lang(zh-TW) .big em { font-style: normal; }
 :lang(zh-TW) .big { line-height: 1.2; }
-:lang(zh-TW) .lede { line-height: 1.6; }
+:lang(zh-TW) .about .lede { line-height: 1.6; }
+.speaking:lang(zh-TW) :is(.lede, .talk h3, .cta-copy) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
