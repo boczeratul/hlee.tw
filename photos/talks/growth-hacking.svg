@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <defs>
+    <radialGradient id="glow" cx="44%" cy="50%" r="48%">
+      <stop stop-color="#ff9f43" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff9f43" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="#161412"/>
+  <rect width="800" height="320" fill="url(#glow)"/>
+
+  <!-- A single validated idea enters the loop. -->
+  <path d="M134 220C202 220 193 160 265 160" fill="none" stroke="#ede6da" stroke-width="3"/>
+  <circle cx="134" cy="220" r="19" fill="#161412" stroke="#7ee787" stroke-width="2" stroke-opacity="0.5"/>
+  <circle cx="134" cy="220" r="9" fill="#7ee787"/>
+
+  <!-- Each turn feeds the next. -->
+  <g stroke="#ff9f43">
+    <circle cx="350" cy="160" r="85" fill="none" stroke-width="6"/>
+    <path d="M338 62L368 76L338 88L344 75Z M362 258L332 244L362 232L356 245Z"
+          transform="rotate(38 350 160)" fill="#ff9f43" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M314 193V173 M338 193V158 M362 193V139 M386 193V114" stroke-width="13"/>
+  </g>
+
+  <!-- Connections multiply as the network grows. -->
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M435 160H510L561 111L627 85L674 145L640 220L562 207L510 160
+             M561 111L600 158L562 207L561 111 M510 160L600 158L627 85
+             M561 111L674 145L600 158L640 220L627 85 M562 207L674 145"
+          stroke="#ede6da" stroke-opacity="0.48"/>
+    <path d="M435 160H510L561 111L627 85 M510 160L562 207L600 158L674 145" stroke="#ff9f43"/>
+  </g>
+  <g fill="#161412" stroke="#ede6da" stroke-width="3">
+    <circle cx="510" cy="160" r="9" stroke="#ff9f43"/>
+    <circle cx="561" cy="111" r="9"/>
+    <circle cx="562" cy="207" r="10" stroke="#ff9f43"/>
+    <circle cx="600" cy="158" r="11" fill="#ff9f43" stroke="#ff9f43"/>
+    <circle cx="627" cy="85" r="9" fill="#7ee787" stroke="#7ee787"/>
+    <circle cx="640" cy="220" r="8"/>
+    <circle cx="674" cy="145" r="10" stroke="#ff9f43"/>
+  </g>
+</svg>
